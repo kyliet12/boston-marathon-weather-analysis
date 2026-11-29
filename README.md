@@ -57,7 +57,7 @@ Open-Meteo hosts a historical weather API containing weather information from 19
 Python 3.10+ with pandas, numpy, matplotlib, seaborn, scipy, and statsmodels
 
 **Data Acquisition:**
-The raw results from Hanft's repository can be found in `data/raw/`. If the data is not present, download the 2015 through 2019 from the [Boston Marathon Data Project](https://github.com/adrian3/Boston-Marathon-Data-Project/tree/master).
+The raw results from Hanft's repository can be found in `data/raw/`. If the data is not present, download the 2015 through 2019 results from the [Boston Marathon Data Project](https://github.com/adrian3/Boston-Marathon-Data-Project/tree/master).
 
 **Data Preprocessing:**
 Run `data_preprocessing.ipynb` top-to-bottom to obtain and clean raw records and regenerate the files in `data/processed/`
